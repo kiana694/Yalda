@@ -7,6 +7,20 @@ var mute = document.getElementById('mute');
 var greeting = 'یلداتون مبارک!';
 var timers = [];
 
+function makeLeaves() {
+  var colors = ['#d9541e', '#e8892b', '#c8102e', '#f3b23a', '#a8441a'];
+  for (var i = 0; i < 18; i++) {
+    var leaf = document.createElement('i');
+    leaf.className = 'leaf';
+    leaf.style.left = (Math.random() * 100) + 'vw';
+    leaf.style.width = leaf.style.height = (9 + Math.random() * 8) + 'px';
+    leaf.style.background = colors[i % colors.length];
+    leaf.style.animationDuration = (9 + Math.random() * 9) + 's';
+    leaf.style.animationDelay = (-Math.random() * 18) + 's';
+    snow.appendChild(leaf);
+  }
+}
+
 function makeSnow() {
   for (var i = 0; i < 40; i++) {
     var flake = document.createElement('i');
@@ -84,3 +98,4 @@ mute.addEventListener('click', function () {
 });
 
 makeSnow();
+makeLeaves();

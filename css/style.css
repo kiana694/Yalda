@@ -156,4 +156,25 @@ body {
   .scene *, .message, .snow i { animation-duration: 0.01s !important; transition-duration: 0.01s !important; transition-delay: 0s !important; }
 }
 
-.credit { margin-top: 10px; font-size: 0.75rem; color: rgba(251, 241, 227, 0.5); direction: ltr; }
+
+.trunk { fill: #4a2a18; }
+.l1 { fill: #d9541e; }
+.l2 { fill: #e8892b; }
+.l3 { fill: #c8102e; }
+.l4 { fill: #f3b23a; }
+.tree { transform-box: fill-box; transform-origin: bottom center; animation: sway 4s ease-in-out infinite alternate; }
+.tree-right { animation-delay: -2s; }
+@keyframes sway { from { transform: rotate(-1.5deg); } to { transform: rotate(1.5deg); } }
+
+.snow i.leaf {
+  border-radius: 0 80% 0 80%;
+  opacity: 0.9;
+  animation-name: leaf-fall;
+}
+@keyframes leaf-fall {
+  0%   { transform: translate(0, 0) rotate(0deg); }
+  25%  { transform: translate(40px, 26vh) rotate(100deg); }
+  50%  { transform: translate(-20px, 52vh) rotate(200deg); }
+  75%  { transform: translate(35px, 78vh) rotate(290deg); }
+  100% { transform: translate(0, 105vh) rotate(380deg); }
+}
