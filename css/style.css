@@ -157,24 +157,20 @@ body {
 }
 
 
-.trunk { fill: #4a2a18; }
-.l1 { fill: #d9541e; }
-.l2 { fill: #e8892b; }
-.l3 { fill: #c8102e; }
-.l4 { fill: #f3b23a; }
+.c1 { fill: #f7d25a; }
+.c2 { fill: #e8892b; }
+.c3 { fill: #d9541e; }
+.c4 { fill: #c8102e; }
+.c5 { fill: #8f4a1c; }
 .tree { transform-box: fill-box; transform-origin: bottom center; animation: sway 4s ease-in-out infinite alternate; }
 .tree-right { animation-delay: -2s; }
 @keyframes sway { from { transform: rotate(-1.5deg); } to { transform: rotate(1.5deg); } }
 
-.snow i.leaf {
-  border-radius: 0 80% 0 80%;
-  opacity: 0.9;
-  animation-name: leaf-fall;
+.snow .leaf {
+  position: absolute;
+  top: 0;
+  left: 0;
+  filter: drop-shadow(0 3px 2px rgba(0, 0, 0, 0.4));
+  will-change: transform;
 }
-@keyframes leaf-fall {
-  0%   { transform: translate(0, 0) rotate(0deg); }
-  25%  { transform: translate(40px, 26vh) rotate(100deg); }
-  50%  { transform: translate(-20px, 52vh) rotate(200deg); }
-  75%  { transform: translate(35px, 78vh) rotate(290deg); }
-  100% { transform: translate(0, 105vh) rotate(380deg); }
 }
