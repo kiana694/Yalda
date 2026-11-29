@@ -1,7 +1,29 @@
 # Yalda
 
-کارت پستال تبریک یلدا — a Yalda Night greeting postcard.
+کارت پستال تبریک یلدا — a Yalda Night greeting card.
 
-A single, simple HTML page. Pushing to `main` deploys it to GitHub Pages.
+A courier rides in on a horse, opens a gift and says «یلداتون مبارک!».
+Plain HTML, CSS and JavaScript, no build step. Pushing to `main` deploys it to GitHub Pages.
 
 Live: https://kiana694.github.io/Yalda/
+
+## Structure
+
+```
+index.html            the page and the SVG scene
+css/style.css         background, scene colors and animations
+js/card.js            the story: ride, stop, open the gift, snow, seeds
+js/sound.js           hoofbeats, chime, voice and optional music
+assets/images/        moon, stars and fruits backgrounds
+assets/audio/         voice.mp3 (ElevenLabs), optional music.mp3
+```
+
+## Run locally
+
+Open `index.html` in a browser, or serve the folder:
+
+```
+python3 -m http.server 8000
+```
+
+Voice: ElevenLabs.

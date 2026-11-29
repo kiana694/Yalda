@@ -14,10 +14,10 @@ function startAudio() {
     var data = noise.getChannelData(0);
     for (var i = 0; i < data.length; i++) data[i] = Math.random() * 2 - 1;
 
-    voiceFile = new Audio('voice.mp3');
+    voiceFile = new Audio('assets/audio/voice.mp3');
     voiceFile.load();
 
-    music = new Audio('music.mp3');
+    music = new Audio('assets/audio/music.mp3');
     music.loop = true;
     music.volume = 0.4;
   }
